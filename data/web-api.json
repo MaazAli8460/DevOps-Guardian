@@ -1,0 +1,28 @@
+{
+    "status": "unhealthy",
+    "active_version": "v1.2.0-deploy-failure",
+    "previous_version": "v1.1.5",
+    "desired_count": 2,
+    "current_count": 2,
+    "logs": [
+        "[2026-07-06 22:00:01] INFO starting gunicorn server on port 8000",
+        "[2026-07-06 22:00:03] INFO database connection pool initialized",
+        "[2026-07-06 22:00:05] INFO application started successfully, version v1.2.0-deploy-failure",
+        "[2026-07-06 22:00:10] INFO GET /healthz 200 OK (latency: 12ms)",
+        "[2026-07-06 22:01:15] INFO GET /api/v1/users 200 OK (latency: 45ms)",
+        "[2026-07-06 22:02:20] ERROR CRITICAL: [DatabaseConnectionError] failed to connect to database host db-primary.cluster.internal:5432. Connection timed out after 10000ms.",
+        "[2026-07-06 22:02:21] ERROR GET /api/v1/orders 500 Internal Server Error (latency: 10015ms)",
+        "[2026-07-06 22:02:30] ERROR CRITICAL: [DatabaseConnectionError] failed to connect to database host db-primary.cluster.internal:5432. Connection timed out after 10000ms.",
+        "[2026-07-06 22:02:31] ERROR GET /api/v1/orders 500 Internal Server Error (latency: 10002ms)",
+        "[2026-07-06 22:02:32] WARNING ALB Health Check failed for container instance i-03c73bb9e211833a",
+        "[2026-07-06 22:02:40] ERROR CRITICAL: [DatabaseConnectionError] failed to connect to database host db-primary.cluster.internal:5432. Connection timed out after 10000ms.",
+        "[2026-07-06 22:02:41] ERROR GET /healthz 500 Internal Server Error (latency: 10005ms)",
+        "[2026-07-06 22:02:45] CRITICAL ALB Target Group reports 0 healthy hosts. Service is DOWN."
+    ],
+    "metrics": {
+        "cpu_utilization": 88.5,
+        "memory_utilization": 94.2,
+        "error_rate_5xx": 82.0,
+        "request_latency_ms": 10008.0
+    }
+}

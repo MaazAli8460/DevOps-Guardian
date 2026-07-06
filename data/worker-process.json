@@ -1,0 +1,19 @@
+{
+    "status": "healthy",
+    "active_version": "v1.1.5",
+    "previous_version": "v1.1.4",
+    "desired_count": 4,
+    "current_count": 4,
+    "logs": [
+        "[2026-07-06 22:00:00] INFO starting worker event loop",
+        "[2026-07-06 22:00:02] INFO connected to redis queue cluster",
+        "[2026-07-06 22:00:15] INFO processed task 928374-abc successfully",
+        "[2026-07-06 22:01:30] INFO processed task 928375-def successfully"
+    ],
+    "metrics": {
+        "cpu_utilization": 24.1,
+        "memory_utilization": 45.8,
+        "error_rate_5xx": 0.0,
+        "request_latency_ms": 85.0
+    }
+}

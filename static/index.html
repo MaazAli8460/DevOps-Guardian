@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DevOps Guardian Dashboard</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+    <div class="glass-container main-wrapper">
+        <header>
+            <div class="logo">
+                <span class="icon">🛡️</span> DevOps Guardian
+            </div>
+            <div class="status-badge" id="systemStatusBadge">System Active</div>
+        </header>
+
+        <main>
+            <section class="control-panel">
+                <h2>Trigger Analysis</h2>
+                <p>Select a service to analyze its metrics and diagnose potential anomalies.</p>
+                <div class="input-group">
+                    <input type="text" id="serviceInput" value="web-api" placeholder="Enter service name (e.g. web-api)">
+                    <button id="diagnoseBtn" class="btn primary-btn">Diagnose Service</button>
+                </div>
+            </section>
+
+            <section class="results-panel glass-panel hidden" id="resultsPanel">
+                <h3>Analysis Results</h3>
+                <div id="loadingIndicator" class="hidden">
+                    <div class="spinner"></div>
+                    <p>Analyzing metrics, logs, and proposing actions...</p>
+                </div>
+                <div id="resultContent"></div>
+            </section>
+
+            <section class="approval-panel glass-panel hidden" id="approvalPanel">
+                <div class="alert-header">
+                    <span class="alert-icon">⚠️</span>
+                    <h3>Security Gate: Action Blocked</h3>
+                </div>
+                <div class="alert-body">
+                    <p><strong>Action:</strong> <span id="pendingActionName"></span></p>
+                    <p><strong>Service:</strong> <span id="pendingService"></span></p>
+                    <p><strong>Risk Tier:</strong> <span id="pendingRiskTier" class="risk-badge"></span></p>
+                    <p><strong>Message:</strong> <span id="pendingMessage"></span></p>
+                </div>
+                <div class="action-buttons">
+                    <button id="approveBtn" class="btn danger-btn">Approve & Execute</button>
+                    <button id="rejectBtn" class="btn secondary-btn">Reject</button>
+                </div>
+            </section>
+        </main>
+    </div>
+    
+    <script src="/app.js"></script>
+</body>
+</html>

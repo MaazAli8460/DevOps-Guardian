@@ -1,0 +1,1 @@
+{"id": "ACT-F54450", "service_name": "web-api", "action": "rollback_deployment", "params": {"desired_count": null, "target_version": "previous"}, "risk_tier": "high", "justification": "Based on the diagnosis, rolling back is the safest automated action.", "security_message": "Policy mandates that medium/high risk actions require administrator approval."}
